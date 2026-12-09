@@ -1,18 +1,5 @@
 - type: "Upcoming Talks"
   members:
-    - talk_id: "RAIN-2026-12-08-TARDOS"
-      speaker: "Eva Tardos"
-      date: "Dec 8, 2026"
-      affiliation: "Cornell University"
-      time: "4:30–5:30 PM PT"
-      location: "Y2E2 299"
-      title: "Learning vs. Optimizing Players in Budgeted Games"
-      abstract: |-
-        We study repeated general games over T rounds between a utility-maximizing optimizer and a learning agent, where budget constraints couple the players' decisions across rounds. Without budgets, low swap regret simultaneously guarantees the learner sublinear regret and caps the optimizer at its Stackelberg value. Budgets break this picture: adversarial no-regret becomes impossible, so the natural goals are non-manipulability ---no adaptive optimizer earns more than its Budgeted Stackelberg Equilibrium value---and low stochastic regret when the optimizer plays a fixed mixed strategy.
-
-        We give an efficient, budget-feasible learning algorithm that achieves both goals in every budgeted game: against any adaptive optimizer, budgeted or not, with $O(\sqrt{T})$ error. Our learner best responds to forecasts of the optimizer's play that are calibrated in two novel senses, response calibration, that prevents manipulation and a dual-weighted Lagrangian calibration that ensures low regret, as under budgets the calibration that prevents manipulation no longer yields low stochastic regret. Although low calibration error requires randomized forecasts---distributions over a continuous space that need not have a succinct representation or be directly computable---we construct such forecasts in polynomial time by simulating online gradient ascent. Joint work with Giannis Fikioris and Balu Sivan.
-      bio: |-
-        Éva Tardos is a Jacob Gould Schurman Professor of Computer Science, was chair of the Department of Computer Science 2006-2010 and 2020-2023. She received her BA and PhD from Eötvös University in Budapest. Her research interest is the interface of algorithms and incentives.  She is most known for her work on quantifying the efficiency of selfish routing. She has been elected to the National Academy of Sciences, the National Academy of Engineering, the American Philosophical Society, the American Academy of Arts and Sciences, and external member of the Hungarian and Austrian Academies of Sciences. She is the recipient of a number of fellowships and awards including the Packard Fellowship, the Gödel Prize, Dantzig Prize, Fulkerson Prize, ETACS prize, the IEEE von Neumann Medal and the SIGecom Lifetime achievement award. She co-wrote the widely used textbook Algorithms Design. She has been Editor-in-Chief of the Journal of the ACM and of the SIAM Journal of Computing, has been editor of several other journals, and was program committee member and chair for several ACM and IEEE conferences, including ACM EC in 2013.
     - talk_id: "RAIN-2027-01-12-SHORRER"
       speaker: "Ran Shorrer"
       date: "Jan 12, 2027"
