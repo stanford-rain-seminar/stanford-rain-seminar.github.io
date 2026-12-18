@@ -12,7 +12,7 @@ Stanford RAIN/OR (**R**ecent advances in **A**I, **IN**centives, and **O**perati
 
 {% for category in site.data.talks %}
 <h2 id="{{ category.type | slugify }}">{{ category.type }}</h2>
-{% include talk-list.html members=category.members %}
+{% include talk-list.html members=category.members show_positions=true %}
 {% endfor %}
 
 Browse the [RAIN/OR seminar talk archive](/archive/).

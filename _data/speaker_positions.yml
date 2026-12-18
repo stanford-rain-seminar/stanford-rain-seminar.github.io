@@ -1,0 +1,39 @@
+# Public website metadata, verified December 17, 2026.
+# Positions are displayed for upcoming talks only, keyed by immutable Talk ID.
+
+# https://econ.la.psu.edu/people/rzs5627/
+RAIN-2027-01-12-SHORRER:
+  position: "Associate Professor"
+
+# https://gps.ucsd.edu/faculty-directory/emily-aiken.html
+RAIN-2027-01-25-AIKEN:
+  position: "Assistant Professor"
+
+# https://polisci.mit.edu/people/bailey-flanigan
+RAIN-2027-02-09-FLANIGAN:
+  position: "Assistant Professor"
+
+# https://economics.yale.edu/people/dirk-bergemann
+RAIN-2027-02-24-BERGEMANN:
+  position: "Professor"
+
+# https://profiles.stanford.edu/youssef-allouah?tab=bio
+RAIN-2027-03-02-ALLOUAH:
+  affiliation: "Stanford University"
+  position: "Postdoctoral Scholar"
+
+# https://www.di.ens.fr/~vcohen/cv_COHEN-ADDAD.pdf
+RAIN-2027-01-12-COHEN-ADDAD:
+  position: "Senior Staff Research Scientist"
+
+# https://www.hks.harvard.edu/faculty/sharad-goel
+RAIN-2027-03-30-GOEL:
+  position: "Professor"
+
+# https://www.kiragoldner.com/
+RAIN-2027-04-06-GOLDNER:
+  position: "Assistant Professor"
+
+# https://hanlin-zhang.com/
+RAIN-2027-04-27-ZHANG:
+  position: "PhD Candidate"
