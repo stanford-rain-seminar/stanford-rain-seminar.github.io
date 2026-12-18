@@ -6,8 +6,15 @@
       <div class="talk-heading">
         <div class="talk-heading-copy">
           <h3 class="talk-presenter">{{ talk.speaker }}</h3>
-          {% if talk.affiliation %}
-          <div class="talk-affiliation">{{ talk.affiliation }}</div>
+          {% assign display_affiliation = talk.affiliation %}
+          {% assign display_position = nil %}
+          {% if include.show_positions %}
+            {% assign speaker_position = site.data.speaker_positions[talk.talk_id] %}
+            {% assign display_affiliation = display_affiliation | default: speaker_position.affiliation %}
+            {% assign display_position = speaker_position.position %}
+          {% endif %}
+          {% if display_affiliation or display_position %}
+          <div class="talk-affiliation">{{ display_affiliation }}{% if display_affiliation and display_position %}, {% endif %}{{ display_position | escape }}</div>
           {% endif %}
         </div>
         {% if talk.date %}
