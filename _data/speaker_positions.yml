@@ -5,6 +5,14 @@
 RAIN-2027-01-12-SHORRER:
   position: "Associate Professor"
 
+# https://fatkhullin.github.io/
+RAIN-2027-01-19-FATKHULLIN:
+  position: "Postdoctoral Scholar"
+
+# https://profiles.stanford.edu/justin-hadad
+RAIN-2027-01-26-HADAD:
+  position: "Postdoctoral Scholar"
+
 # https://gps.ucsd.edu/faculty-directory/emily-aiken.html
 RAIN-2027-01-25-AIKEN:
   position: "Assistant Professor"
@@ -12,6 +20,10 @@ RAIN-2027-01-25-AIKEN:
 # https://polisci.mit.edu/people/bailey-flanigan
 RAIN-2027-02-09-FLANIGAN:
   position: "Assistant Professor"
+
+# https://yinbinhan.github.io/
+RAIN-2027-02-16-HAN:
+  position: "PhD Candidate"
 
 # https://economics.yale.edu/people/dirk-bergemann
 RAIN-2027-02-24-BERGEMANN:
